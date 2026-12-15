@@ -1,0 +1,116 @@
+{
+  "patch_name": "《Standard Procedures》简体中文汉化补丁",
+  "patch_version": "1.0.0",
+  "locale": "zh_CN",
+  "game_engine": "Godot 4.8.0 (stable) Windows x86_64",
+  "original_pck": {
+    "file": "Standard_Procedures.pck",
+    "size": 318027452,
+    "sha256": "d8880c7f69c4cbe7376b381c3f7fbb122ebebfd95bbbbb8f36be4c7f4154839f"
+  },
+  "patched_pck": {
+    "file": "Standard_Procedures.pck",
+    "size": 326447528,
+    "sha256": "4c7caeb5f9137d27d2be5e052363c308caf63204d778713c350c722aeeb8c989"
+  },
+  "pck_structure": {
+    "original_entries": 11341,
+    "patched_entries": 11345,
+    "removed_entries": 0,
+    "changed_entries": [
+      "project.binary"
+    ],
+    "added_entries": [
+      "zh_patch.gd",
+      "zh_patch/zh_translations.json",
+      "zh_patch/zh_patterns.json",
+      "zh_patch/zh_font.otf"
+    ]
+  },
+  "modified_entries": [
+    {
+      "pck_path": "project.binary",
+      "change": "ECFG 条目数 146→147；在 autoload/SaveSystem 后插入 autoload/ZhPatch = *res://zh_patch.gd",
+      "before_size": 29666,
+      "after_size": 29718,
+      "before_sha256": "963056b2b0561e50de1da4d7673d7315582e0a478b5e723186cdf24f9011780d"
+    }
+  ],
+  "added_entries": [
+    {
+      "pck_path": "zh_patch.gd",
+      "size": 5745,
+      "sha256": "504dfb00747f7af428d8c3ac351174c246e4eba678cdd7fcd3502e8a0cb1f4a3",
+      "source_file": "zh_patch_files/zh_patch.gd",
+      "description": "autoload 运行时脚本：加载词典/句式规则、注册 zh_CN 翻译、安装内置中文字体回退"
+    },
+    {
+      "pck_path": "zh_patch/zh_translations.json",
+      "size": 70009,
+      "sha256": "18ca5612a44e58892ce822e893a1ccd0112b74ffdd4f3d9f943a7e5ad9392d55",
+      "source_file": "zh_patch_files/zh_translations.json",
+      "description": "简体中文翻译词典（1152 条，JSON 对象：原文→译文，UTF-8）"
+    },
+    {
+      "pck_path": "zh_patch/zh_patterns.json",
+      "size": 12652,
+      "sha256": "6b1b1944ac91780bdce450367322709eef4817704db68aa91f07e308d09b22ba",
+      "source_file": "zh_patch_files/zh_patterns.json",
+      "description": "动态文本翻译规则（109 条：[正则, 译文模板]，用于带数字/玩家名/按键名的运行时文本）"
+    },
+    {
+      "pck_path": "zh_patch/zh_font.otf",
+      "size": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9",
+      "source_file": "zh_patch_files/zh_font.otf",
+      "description": "Noto Sans SC Regular（SIL Open Font License 1.1），作为全局字体回退防止中文缺字"
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\Standard_Procedures.pck",
+      "size": 326447528,
+      "sha256": "4c7caeb5f9137d27d2be5e052363c308caf63204d778713c350c722aeeb8c989"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\install_zh_patch.py",
+      "size": 20208,
+      "sha256": "4e81be0959e0bad282c89dcf84ac24290a21fcd7da11d5e5d96ac234037fb19c"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\install_zh_patch.bat",
+      "size": 541,
+      "sha256": "9dae55c07c945bc6da6d75cf522641e7ed8112b66d2e29ff985e74a4871b4c6d"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\restore_original.bat",
+      "size": 126,
+      "sha256": "ef7183229592c89bdf707e6c21470f46e59cea05da58abf9f5eab788822327bf"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\README_使用说明.txt",
+      "size": 6392,
+      "sha256": "7626c3045e0411f72ffbc25a26d61e0f5aac79ffbeebdb3db18ab88f1b47871c"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\zh_patch_files\\zh_font.otf",
+      "size": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\zh_patch_files\\zh_patch.gd",
+      "size": 5745,
+      "sha256": "504dfb00747f7af428d8c3ac351174c246e4eba678cdd7fcd3502e8a0cb1f4a3"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\zh_patch_files\\zh_patterns.json",
+      "size": 12652,
+      "sha256": "6b1b1944ac91780bdce450367322709eef4817704db68aa91f07e308d09b22ba"
+    },
+    {
+      "path": "D:/Buddy/2026-12-15-08-47-56/dist\\zh_patch_files\\zh_translations.json",
+      "size": 70009,
+      "sha256": "18ca5612a44e58892ce822e893a1ccd0112b74ffdd4f3d9f943a7e5ad9392d55"
+    }
+  ]
+}
